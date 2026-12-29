@@ -2,7 +2,19 @@
 
 A local, phone-style simulation for tomorrow’s appliance visits. Uses mock customers and prices. No dialer, real calls, SMS, technician dispatch or live human operator.
 
-[Uncut real-time demo](docs/demo.mp4) · [Listen to the dialogue](docs/demo.m4a) · [Integration design](docs/integration.md) · [Schema](backend/database/sql/schema.sql) · [Schedule query](backend/database/sql/schedule.sql) · [10 training conversations](data/samples.jsonl)
+## Assignment submission
+
+**Vishal Bhagat** · AI/ML Internship · Voice AI Agent
+
+| Deliverable | Links |
+|---|---|
+| Run the project | [Setup steps](#run-locally) · [Database schema](backend/database/sql/schema.sql) · [Schedule query](backend/database/sql/schedule.sql) |
+| Three-minute demo | [Watch or download the narrated walkthrough](docs/assignment-demo.mp4) · [Uncut voice session](docs/demo.mp4) · [Audio only](docs/demo.m4a) |
+| LangSmith RunTree exports | [Successful confirmation](docs/traces/success.json) · [Simulated booking timeout](docs/traces/failed.json) |
+| Design | [Conversation flow](#flow) · [Booking platform integration](docs/integration.md) |
+| Evaluation | [All eight case results](docs/test-results.md) · [10 Hindi and English training samples](data/samples.jsonl) |
+
+The three-minute walkthrough uses scripted customer turns and edited timing to show four scenarios. The separate uncut session preserves the response delays. Both recordings include audio. The trace files are local exports of the graph runs, viewable without signing in.
 
 ## Continuous real-time recording
 
@@ -121,7 +133,7 @@ See the [saved MongoDB turn](docs/traces/mongo-turn.json). This excerpt abbrevia
 
 ## Verification
 
-Run `.\.venv\Scripts\python -m pytest -v` with both containers running. Each test creates and drops only its own random SQL schema and MongoDB database. No browser, provider keys or model downloads required. All eight assignment scenarios passed locally. Additional tests cover AI wording, local-only requests, unsupported fields, direct symptom handling, audio input validation and fallback behavior.
+Run `.\.venv\Scripts\python -m pytest -v` with both containers running. Each database integration test creates and drops its own random SQL schema and MongoDB database. No browser, provider keys or model downloads required. All eight assignment scenarios passed locally. Additional tests cover AI wording, local-only requests, unsupported fields, direct symptom handling, audio input validation and fallback behavior.
 
 | Customer reply | Observed outcome |
 |---|---|
@@ -150,6 +162,4 @@ With Chrome and Playwright installed, run `python -m scripts.check_voice` to sim
 
 [Successful confirmation](docs/traces/success.json) and [failed booking](docs/traces/failed.json) are local LangSmith RunTree exports with child nodes. The failure is an intentional timeout injected in a rolled-back test transaction. To create hosted runs, set `LANGSMITH_TRACING=true`, `LANGSMITH_API_KEY` and `LANGSMITH_PROJECT` in .env and run `.\.venv\Scripts\python -m scripts.traces`. Inspect **success** and **failed** in that project. Hosted tracing sends mock dialogue and state to LangSmith. Never commit .env.
 
-The main demo is the uncut session. To make another recording, follow the real-time recording instructions above. The optional scripted walkthrough uses `python -m scripts.record_demo` and exports to `docs/scripted-demo.mp4`.
-
-# VoiceAssistant_Shramii
+The uncut session is saved as docs/demo.mp4. To make another recording, follow the real-time recording instructions above. The optional scripted walkthrough uses `python -m scripts.record_demo` and exports to `docs/scripted-demo.mp4`.

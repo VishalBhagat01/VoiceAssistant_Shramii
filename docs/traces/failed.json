@@ -1,10 +1,10 @@
 {
-  "id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
-  "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+  "id": "01a2c08d-85d2-760d-9f28-8ecc30de8cba",
+  "trace_id": "01a2c08d-85d2-760d-9f28-8ecc30de8cba",
   "name": "failed",
   "run_type": "chain",
-  "start_time": "2026-12-28 14:03:58.909625+00:00",
-  "end_time": "2026-12-28 14:03:58.932009+00:00",
+  "start_time": "2026-12-29 06:47:10.034215+00:00",
+  "end_time": "2026-12-29 06:47:10.184771+00:00",
   "inputs": {
     "cid": 101,
     "phase": "review",
@@ -22,12 +22,12 @@
   "error": "TimeoutError('Simulated booking timeout')",
   "child_runs": [
     {
-      "id": "01a2bcf7-1440-7758-a579-834bad431735",
-      "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+      "id": "01a2c08d-85d3-7459-ac7d-f9fda696bb8e",
+      "trace_id": "01a2c08d-85d2-760d-9f28-8ecc30de8cba",
       "name": "identify",
       "run_type": "chain",
-      "start_time": "2026-12-28 14:03:58.912715+00:00",
-      "end_time": "2026-12-28 14:03:58.912715+00:00",
+      "start_time": "2026-12-29 06:47:10.035341+00:00",
+      "end_time": "2026-12-29 06:47:10.035341+00:00",
       "inputs": {
         "cid": 101,
         "text": "yes",
@@ -46,12 +46,12 @@
       "child_runs": []
     },
     {
-      "id": "01a2bcf7-1441-700e-9bff-f94df6cc1282",
-      "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+      "id": "01a2c08d-85d4-72cf-8337-ed13ad152fdb",
+      "trace_id": "01a2c08d-85d2-760d-9f28-8ecc30de8cba",
       "name": "collect",
       "run_type": "chain",
-      "start_time": "2026-12-28 14:03:58.913249+00:00",
-      "end_time": "2026-12-28 14:03:58.914457+00:00",
+      "start_time": "2026-12-29 06:47:10.035889+00:00",
+      "end_time": "2026-12-29 06:47:10.035889+00:00",
       "inputs": {
         "cid": 101,
         "text": "yes",
@@ -72,12 +72,12 @@
       "error": null,
       "child_runs": [
         {
-          "id": "01a2bcf7-1442-73e1-badb-d24cf98b738e",
-          "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+          "id": "01a2c08d-85d4-72cf-8337-ed143a253ec1",
+          "trace_id": "01a2c08d-85d2-760d-9f28-8ecc30de8cba",
           "name": "RunnableCallable",
           "run_type": "chain",
-          "start_time": "2026-12-28 14:03:58.913850+00:00",
-          "end_time": "2026-12-28 14:03:58.913850+00:00",
+          "start_time": "2026-12-29 06:47:10.035889+00:00",
+          "end_time": "2026-12-29 06:47:10.035889+00:00",
           "inputs": {
             "route": "confirm",
             "reason": "Explicit approval",
@@ -102,12 +102,12 @@
       ]
     },
     {
-      "id": "01a2bcf7-1443-7794-9f24-dad1d8906612",
-      "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+      "id": "01a2c08d-85d4-72cf-8337-ed1595b427c9",
+      "trace_id": "01a2c08d-85d2-760d-9f28-8ecc30de8cba",
       "name": "confirm",
       "run_type": "chain",
-      "start_time": "2026-12-28 14:03:58.914457+00:00",
-      "end_time": "2026-12-28 14:03:58.925283+00:00",
+      "start_time": "2026-12-29 06:47:10.036471+00:00",
+      "end_time": "2026-12-29 06:47:10.074898+00:00",
       "inputs": {
         "cid": 101,
         "text": "yes",
