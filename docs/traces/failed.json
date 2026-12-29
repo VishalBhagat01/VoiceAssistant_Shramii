@@ -1,0 +1,131 @@
+{
+  "id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+  "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+  "name": "failed",
+  "run_type": "chain",
+  "start_time": "2026-12-28 14:03:58.909625+00:00",
+  "end_time": "2026-12-28 14:03:58.932009+00:00",
+  "inputs": {
+    "cid": 101,
+    "phase": "review",
+    "original": 1,
+    "text": "yes",
+    "attempts": 0,
+    "result": "active",
+    "details": {
+      "problem": "leaks",
+      "landmark": "near park",
+      "period": "morning"
+    }
+  },
+  "outputs": {},
+  "error": "TimeoutError('Simulated booking timeout')",
+  "child_runs": [
+    {
+      "id": "01a2bcf7-1440-7758-a579-834bad431735",
+      "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+      "name": "identify",
+      "run_type": "chain",
+      "start_time": "2026-12-28 14:03:58.912715+00:00",
+      "end_time": "2026-12-28 14:03:58.912715+00:00",
+      "inputs": {
+        "cid": 101,
+        "text": "yes",
+        "phase": "review",
+        "details": {
+          "problem": "leaks",
+          "landmark": "near park",
+          "period": "morning"
+        },
+        "attempts": 0,
+        "original": 1,
+        "result": "active"
+      },
+      "outputs": {},
+      "error": null,
+      "child_runs": []
+    },
+    {
+      "id": "01a2bcf7-1441-700e-9bff-f94df6cc1282",
+      "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+      "name": "collect",
+      "run_type": "chain",
+      "start_time": "2026-12-28 14:03:58.913249+00:00",
+      "end_time": "2026-12-28 14:03:58.914457+00:00",
+      "inputs": {
+        "cid": 101,
+        "text": "yes",
+        "phase": "review",
+        "details": {
+          "problem": "leaks",
+          "landmark": "near park",
+          "period": "morning"
+        },
+        "attempts": 0,
+        "original": 1,
+        "result": "active"
+      },
+      "outputs": {
+        "route": "confirm",
+        "reason": "Explicit approval"
+      },
+      "error": null,
+      "child_runs": [
+        {
+          "id": "01a2bcf7-1442-73e1-badb-d24cf98b738e",
+          "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+          "name": "RunnableCallable",
+          "run_type": "chain",
+          "start_time": "2026-12-28 14:03:58.913850+00:00",
+          "end_time": "2026-12-28 14:03:58.913850+00:00",
+          "inputs": {
+            "route": "confirm",
+            "reason": "Explicit approval",
+            "cid": 101,
+            "text": "yes",
+            "phase": "review",
+            "details": {
+              "problem": "leaks",
+              "landmark": "near park",
+              "period": "morning"
+            },
+            "attempts": 0,
+            "original": 1,
+            "result": "active"
+          },
+          "outputs": {
+            "output": "confirm"
+          },
+          "error": null,
+          "child_runs": []
+        }
+      ]
+    },
+    {
+      "id": "01a2bcf7-1443-7794-9f24-dad1d8906612",
+      "trace_id": "01a2bcf7-143e-77e0-86a5-40cc5a500871",
+      "name": "confirm",
+      "run_type": "chain",
+      "start_time": "2026-12-28 14:03:58.914457+00:00",
+      "end_time": "2026-12-28 14:03:58.925283+00:00",
+      "inputs": {
+        "cid": 101,
+        "text": "yes",
+        "phase": "review",
+        "details": {
+          "problem": "leaks",
+          "landmark": "near park",
+          "period": "morning"
+        },
+        "route": "confirm",
+        "reason": "Explicit approval",
+        "attempts": 0,
+        "original": 1,
+        "result": "active"
+      },
+      "outputs": {},
+      "error": "TimeoutError('Simulated booking timeout')",
+      "child_runs": []
+    }
+  ]
+}

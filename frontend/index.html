@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shramii · Visit desk</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><div class="wrap"><div class="logo"><i></i><i></i><i></i><i></i><i></i></div>Shramii <span> / &nbsp; Visit desk</span><small>● &nbsp; Local simulation</small></div></header>
+<main class="wrap">
+<div class="title"><div><h1>Tomorrow’s visits</h1><div id="date"></div></div><button id="reset">↻ &nbsp; New conversation</button></div>
+<div class="grid">
+<section class="desk">
+<div class="row bar"><div class="avatar" id="av"></div><select id="person" aria-label="Customer"></select>
+<select id="speaker" aria-label="Reply voice"><option value="neural">Kokoro · Local</option><option value="browser">Browser voice</option></select>
+<div class="switch"><button class="selected" id="textMode">Text</button><button id="voiceMode">Voice</button></div></div>
+<div id="messages" role="log"></div>
+<div class="controls">
+<div class="row" id="choices"></div>
+<form class="row"><input id="line" maxlength="500" autocomplete="off" placeholder="Type a reply in English or Hindi…" aria-label="Reply"><button type="button" id="mic" hidden>Speak</button><button class="primary" aria-label="Send" id="send">↑</button></form>
+<div class="row foot"><span id="status" role="status"></span><select id="engine" aria-label="Speech recognition"><option value="local">Local Whisper</option><option value="browser">Browser speech</option></select><select id="language" aria-label="Speech language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option></select></div>
+</div></section>
+<section class="panel"><div class="row tabs"><button class="selected" id="schedule">Schedule</button><button id="queue">Waitlist</button><button id="decision">Details</button></div><div id="content"></div></section>
+</div></main><script src="/static/whisper.js"></script><script src="/static/playback.js"></script><script src="/static/app.js"></script></body></html>

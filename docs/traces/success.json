@@ -1,0 +1,152 @@
+{
+  "id": "01a2bcf7-1427-7688-98ac-8083ea79f625",
+  "trace_id": "01a2bcf7-1427-7688-98ac-8083ea79f625",
+  "name": "success",
+  "run_type": "chain",
+  "start_time": "2026-12-28 14:03:58.887529+00:00",
+  "end_time": "2026-12-28 14:03:58.904372+00:00",
+  "inputs": {
+    "cid": 101,
+    "phase": "review",
+    "original": 1,
+    "text": "yes",
+    "attempts": 0,
+    "result": "active",
+    "details": {
+      "problem": "leaks",
+      "landmark": "near park",
+      "period": "morning"
+    }
+  },
+  "outputs": {
+    "cid": 101,
+    "text": "yes",
+    "phase": "done",
+    "prompt": "Confirmed for tomorrow, 9 to 11 AM. Thank you!",
+    "details": {
+      "problem": "leaks",
+      "landmark": "near park",
+      "period": "morning"
+    },
+    "route": "end",
+    "reason": "Customer approved details and available window",
+    "attempts": 0,
+    "original": 1,
+    "result": "confirmed"
+  },
+  "error": null,
+  "child_runs": [
+    {
+      "id": "01a2bcf7-1429-7589-861d-538b68212a0c",
+      "trace_id": "01a2bcf7-1427-7688-98ac-8083ea79f625",
+      "name": "identify",
+      "run_type": "chain",
+      "start_time": "2026-12-28 14:03:58.889752+00:00",
+      "end_time": "2026-12-28 14:03:58.889752+00:00",
+      "inputs": {
+        "cid": 101,
+        "text": "yes",
+        "phase": "review",
+        "details": {
+          "problem": "leaks",
+          "landmark": "near park",
+          "period": "morning"
+        },
+        "attempts": 0,
+        "original": 1,
+        "result": "active"
+      },
+      "outputs": {},
+      "error": null,
+      "child_runs": []
+    },
+    {
+      "id": "01a2bcf7-142a-70f5-976d-a7fe81ddb049",
+      "trace_id": "01a2bcf7-1427-7688-98ac-8083ea79f625",
+      "name": "collect",
+      "run_type": "chain",
+      "start_time": "2026-12-28 14:03:58.889752+00:00",
+      "end_time": "2026-12-28 14:03:58.894271+00:00",
+      "inputs": {
+        "cid": 101,
+        "text": "yes",
+        "phase": "review",
+        "details": {
+          "problem": "leaks",
+          "landmark": "near park",
+          "period": "morning"
+        },
+        "attempts": 0,
+        "original": 1,
+        "result": "active"
+      },
+      "outputs": {
+        "route": "confirm",
+        "reason": "Explicit approval"
+      },
+      "error": null,
+      "child_runs": [
+        {
+          "id": "01a2bcf7-142e-7053-9913-008b53071048",
+          "trace_id": "01a2bcf7-1427-7688-98ac-8083ea79f625",
+          "name": "RunnableCallable",
+          "run_type": "chain",
+          "start_time": "2026-12-28 14:03:58.893277+00:00",
+          "end_time": "2026-12-28 14:03:58.894271+00:00",
+          "inputs": {
+            "route": "confirm",
+            "reason": "Explicit approval",
+            "cid": 101,
+            "text": "yes",
+            "phase": "review",
+            "details": {
+              "problem": "leaks",
+              "landmark": "near park",
+              "period": "morning"
+            },
+            "attempts": 0,
+            "original": 1,
+            "result": "active"
+          },
+          "outputs": {
+            "output": "confirm"
+          },
+          "error": null,
+          "child_runs": []
+        }
+      ]
+    },
+    {
+      "id": "01a2bcf7-142f-7209-93d0-7154c2a86758",
+      "trace_id": "01a2bcf7-1427-7688-98ac-8083ea79f625",
+      "name": "confirm",
+      "run_type": "chain",
+      "start_time": "2026-12-28 14:03:58.894271+00:00",
+      "end_time": "2026-12-28 14:03:58.903739+00:00",
+      "inputs": {
+        "cid": 101,
+        "text": "yes",
+        "phase": "review",
+        "details": {
+          "problem": "leaks",
+          "landmark": "near park",
+          "period": "morning"
+        },
+        "route": "confirm",
+        "reason": "Explicit approval",
+        "attempts": 0,
+        "original": 1,
+        "result": "active"
+      },
+      "outputs": {
+        "phase": "done",
+        "prompt": "Confirmed for tomorrow, 9 to 11 AM. Thank you!",
+        "reason": "Customer approved details and available window",
+        "result": "confirmed",
+        "route": "end"
+      },
+      "error": null,
+      "child_runs": []
+    }
+  ]
+}

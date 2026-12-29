@@ -1,0 +1,15 @@
+{
+  "_id": {
+    "$oid": "6b326c8c3e094eee43171614"
+  },
+  "conversation_id": "710bc3eb-5ef9-4a57-ab48-7ba613283163",
+  "trace_id": "f57f6c31-6a37-49cc-9288-cca63d718402",
+  "at": {
+    "$date": "2026-12-28T14:05:00.156Z"
+  },
+  "user": "There is a burning smell",
+  "agent": "This sounds urgent. This simulation cannot dispatch help. I\u2019ve flagged this for human review.",
+  "decision": "human",
+  "reason": "Urgent appliance hazard",
+  "extracted": {}
+}

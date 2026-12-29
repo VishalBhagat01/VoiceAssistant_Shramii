@@ -1,0 +1,284 @@
+{
+  "seconds": 134.64,
+  "result": "confirmed",
+  "opening": 4.76,
+  "turns": [
+    {
+      "customer_end": 18.86,
+      "agent_start": 22.57,
+      "delay": 3.71
+    },
+    {
+      "customer_end": 32.23,
+      "agent_start": 41.25,
+      "delay": 9.02
+    },
+    {
+      "customer_end": 48.05,
+      "agent_start": 58.6,
+      "delay": 10.55
+    },
+    {
+      "customer_end": 69.13,
+      "agent_start": 76.15,
+      "delay": 7.02
+    },
+    {
+      "customer_end": 105.61,
+      "agent_start": 107.08,
+      "delay": 1.47
+    },
+    {
+      "customer_end": 123.29,
+      "agent_start": 127.28,
+      "delay": 3.99
+    }
+  ],
+  "events": [
+    {
+      "time": 1.9162000000001862,
+      "type": "reply",
+      "reply": "Hey Maya, is tomorrow convenient for your washer repair? Press 1 to confirm, 2 to cancel, or 3 to reschedule.",
+      "phase": "menu",
+      "ai": "generated",
+      "result": "active"
+    },
+    {
+      "time": 4.702,
+      "type": "agent_audio",
+      "duration": 3.136
+    },
+    {
+      "time": 7.8393000000002795,
+      "type": "agent_audio",
+      "duration": 3.6053333333333333
+    },
+    {
+      "time": 18.287700000000186,
+      "type": "customer_audio",
+      "duration": 0.5973333333333334
+    },
+    {
+      "time": 18.287700000000186,
+      "type": "customer",
+      "text": "1"
+    },
+    {
+      "time": 19.04730000000028,
+      "type": "customer_end"
+    },
+    {
+      "time": 21.054100000000094,
+      "type": "reply",
+      "reply": "What problem are you having with the appliance?",
+      "phase": "problem",
+      "ai": "guarded",
+      "result": "active"
+    },
+    {
+      "time": 22.516300000000278,
+      "type": "agent_audio",
+      "duration": 2.176
+    },
+    {
+      "time": 29.64330000000028,
+      "type": "customer_audio",
+      "duration": 2.517333333333333
+    },
+    {
+      "time": 29.64330000000028,
+      "type": "customer",
+      "text": "Just the occasional leak; nothing major."
+    },
+    {
+      "time": 32.3185,
+      "type": "customer_end"
+    },
+    {
+      "time": 40.31480000000028,
+      "type": "reply",
+      "reply": "Got it. Which landmark is near your home?",
+      "phase": "landmark",
+      "ai": "generated",
+      "result": "active"
+    },
+    {
+      "time": 41.22170000000018,
+      "type": "agent_audio",
+      "duration": 0.768
+    },
+    {
+      "time": 42.293100000000095,
+      "type": "agent_audio",
+      "duration": 1.728
+    },
+    {
+      "time": 46.88380000000028,
+      "type": "customer_audio",
+      "duration": 1.1733333333333333
+    },
+    {
+      "time": 46.88380000000028,
+      "type": "customer",
+      "text": "Close to City Hall."
+    },
+    {
+      "time": 48.21730000000028,
+      "type": "customer_end"
+    },
+    {
+      "time": 56.21720000000018,
+      "type": "reply",
+      "reply": "What time works best for you to schedule the repair visit? Morning, midday, afternoon or evening?",
+      "phase": "period",
+      "ai": "generated",
+      "result": "active"
+    },
+    {
+      "time": 58.54690000000037,
+      "type": "agent_audio",
+      "duration": 2.8586666666666667
+    },
+    {
+      "time": 61.39840000000037,
+      "type": "agent_audio",
+      "duration": 2.474666666666667
+    },
+    {
+      "time": 67.9535,
+      "type": "customer_audio",
+      "duration": 1.088
+    },
+    {
+      "time": 67.9535,
+      "type": "customer",
+      "text": "Midday would be good."
+    },
+    {
+      "time": 69.19720000000018,
+      "type": "customer_end"
+    },
+    {
+      "time": 74.94310000000009,
+      "type": "reply",
+      "reply": "That window is full. Available instead: evening. Maya Patel, I have your washer repair at 14 Lake Road, Close to City Hall. You reported: “Just the occasional leak, nothing major”. The visit would be tomorrow, 11 AM to 1 PM if a slot opens. Join the midday waitlist and release your current slot? Say yes, no or another window.",
+      "phase": "offer",
+      "ai": "understood",
+      "result": "active"
+    },
+    {
+      "time": 76.1005,
+      "type": "agent_audio",
+      "duration": 1.1946666666666668
+    },
+    {
+      "time": 78.3046000000001,
+      "type": "agent_audio",
+      "duration": 1.8346666666666667
+    },
+    {
+      "time": 81.84970000000018,
+      "type": "agent_audio",
+      "duration": 4.522666666666667
+    },
+    {
+      "time": 86.378,
+      "type": "agent_audio",
+      "duration": 3.2
+    },
+    {
+      "time": 89.57830000000028,
+      "type": "agent_audio",
+      "duration": 4.245333333333333
+    },
+    {
+      "time": 93.82710000000009,
+      "type": "agent_audio",
+      "duration": 2.944
+    },
+    {
+      "time": 96.77780000000028,
+      "type": "agent_audio",
+      "duration": 1.92
+    },
+    {
+      "time": 103.56210000000009,
+      "type": "customer_audio",
+      "duration": 1.9413333333333334
+    },
+    {
+      "time": 103.56220000000019,
+      "type": "customer",
+      "text": "No, thanks. Evening instead."
+    },
+    {
+      "time": 105.6571000000001,
+      "type": "customer_end"
+    },
+    {
+      "time": 107.0375,
+      "type": "agent_audio",
+      "duration": 4.522666666666667
+    },
+    {
+      "time": 107.038,
+      "type": "reply",
+      "reply": "Maya Patel, I have your washer repair at 14 Lake Road, Close to City Hall. You reported: “Just the occasional leak, nothing major”. The visit would be tomorrow, 5 to 7 PM. Is that correct? Say yes or no.",
+      "phase": "review",
+      "ai": "rules",
+      "result": "active"
+    },
+    {
+      "time": 111.56740000000038,
+      "type": "agent_audio",
+      "duration": 3.2
+    },
+    {
+      "time": 114.76840000000037,
+      "type": "agent_audio",
+      "duration": 2.7733333333333334
+    },
+    {
+      "time": 117.54930000000027,
+      "type": "agent_audio",
+      "duration": 1.0453333333333332
+    },
+    {
+      "time": 118.59770000000019,
+      "type": "agent_audio",
+      "duration": 1.1306666666666667
+    },
+    {
+      "time": 122.665,
+      "type": "customer_audio",
+      "duration": 0.5333333333333333
+    },
+    {
+      "time": 122.665,
+      "type": "customer",
+      "text": "Yes."
+    },
+    {
+      "time": 123.35790000000037,
+      "type": "customer_end"
+    },
+    {
+      "time": 124.67590000000037,
+      "type": "reply",
+      "reply": "Confirmed for tomorrow, 5 to 7 PM. Thank you!",
+      "phase": "done",
+      "ai": "rules",
+      "result": "confirmed"
+    },
+    {
+      "time": 127.243,
+      "type": "agent_audio",
+      "duration": 2.8373333333333335
+    },
+    {
+      "time": 130.07790000000037,
+      "type": "agent_audio",
+      "duration": 0.832
+    }
+  ]
+}
